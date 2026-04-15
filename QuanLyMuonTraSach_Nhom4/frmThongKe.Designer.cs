@@ -38,7 +38,7 @@
             // rdbDangMuon
             // 
             this.rdbDangMuon.AutoSize = true;
-            this.rdbDangMuon.Location = new System.Drawing.Point(119, 71);
+            this.rdbDangMuon.Location = new System.Drawing.Point(230, 69);
             this.rdbDangMuon.Name = "rdbDangMuon";
             this.rdbDangMuon.Size = new System.Drawing.Size(158, 24);
             this.rdbDangMuon.TabIndex = 0;
@@ -49,18 +49,20 @@
             // rdbQuaHan
             // 
             this.rdbQuaHan.AutoSize = true;
-            this.rdbQuaHan.Location = new System.Drawing.Point(398, 71);
+            this.rdbQuaHan.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.rdbQuaHan.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.rdbQuaHan.Location = new System.Drawing.Point(563, 69);
             this.rdbQuaHan.Name = "rdbQuaHan";
-            this.rdbQuaHan.Size = new System.Drawing.Size(139, 24);
+            this.rdbQuaHan.Size = new System.Drawing.Size(150, 25);
             this.rdbQuaHan.TabIndex = 1;
             this.rdbQuaHan.TabStop = true;
             this.rdbQuaHan.Text = "Sách Quá Hạn";
-            this.rdbQuaHan.UseVisualStyleBackColor = true;
+            this.rdbQuaHan.UseVisualStyleBackColor = false;
             // 
             // dgvThongKe
             // 
             this.dgvThongKe.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvThongKe.Location = new System.Drawing.Point(35, 110);
+            this.dgvThongKe.Location = new System.Drawing.Point(185, 126);
             this.dgvThongKe.Name = "dgvThongKe";
             this.dgvThongKe.RowHeadersWidth = 62;
             this.dgvThongKe.RowTemplate.Height = 28;
@@ -69,7 +71,7 @@
             // 
             // btnThongKe
             // 
-            this.btnThongKe.Location = new System.Drawing.Point(281, 332);
+            this.btnThongKe.Location = new System.Drawing.Point(385, 383);
             this.btnThongKe.Name = "btnThongKe";
             this.btnThongKe.Size = new System.Drawing.Size(110, 39);
             this.btnThongKe.TabIndex = 3;
@@ -81,7 +83,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(978, 644);
             this.Controls.Add(this.btnThongKe);
             this.Controls.Add(this.dgvThongKe);
             this.Controls.Add(this.rdbQuaHan);

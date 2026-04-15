@@ -59,13 +59,13 @@ namespace QuanLyMuonTraSach_Nhom4.DAL
             catch (Exception) { return false; }
         }
 
-        // 3. Tìm kiếm sách (Sử dụng Stored Procedure sp_TimKiemSach bạn đã tạo)
+        // 3. Tìm kiếm sách (Sử dụng Stored Procedure sp_TimKiemSach )
         public List<SachDTO> SearchSach(string keyword)
         {
             List<SachDTO> list = new List<SachDTO>();
             SqlConnection con = dc.getConnect();
             SqlCommand cmd = new SqlCommand("sp_TimKiemSach", con);
-            cmd.CommandType = CommandType.StoredProcedure; // Khai báo dùng SP
+            cmd.CommandType = CommandType.StoredProcedure;
             cmd.Parameters.AddWithValue("@Keyword", keyword);
             try
             {
@@ -76,7 +76,12 @@ namespace QuanLyMuonTraSach_Nhom4.DAL
                     SachDTO s = new SachDTO();
                     s.MaSach = reader.GetString(reader.GetOrdinal("MaSach"));
                     s.TenSach = reader.GetString(reader.GetOrdinal("TenSach"));
+                   
+                    if (!reader.IsDBNull(reader.GetOrdinal("TacGia")))
+                        s.TacGia = reader.GetString(reader.GetOrdinal("TacGia"));
                     s.SoLuongTon = reader.GetInt32(reader.GetOrdinal("SoLuongTon"));
+                    s.DonGia = reader.GetDecimal(reader.GetOrdinal("DonGia"));
+
                     list.Add(s);
                 }
                 con.Close();

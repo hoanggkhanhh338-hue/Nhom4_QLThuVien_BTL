@@ -76,7 +76,7 @@ namespace QuanLyMuonTraSach_Nhom4.DAL
             }
         }
 
-        // 4. Xóa độc giả (Hàm này giúp hết lỗi gạch đỏ ở BUS)
+        // 4. Xóa độc giả 
         public bool DeleteDocGia(string ma)
         {
             SqlConnection con = dc.getConnect();
@@ -91,7 +91,7 @@ namespace QuanLyMuonTraSach_Nhom4.DAL
             }
         }
 
-        // 5. Tìm kiếm độc giả (Hàm này giúp hết lỗi gạch đỏ ở BUS)
+        // 5. Tìm kiếm độc giả 
         public List<DocGiaDTO> SearchDocGia(string keyword)
         {
             List<DocGiaDTO> list = new List<DocGiaDTO>();

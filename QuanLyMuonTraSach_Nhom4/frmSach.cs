@@ -88,7 +88,7 @@ namespace QuanLyMuonTraSach_Nhom4
                 dgvSach.RowHeadersVisible = false; // Ẩn cột mũi tên ngoài cùng
             }
         }
-        // =========================================================
+        
 
         private void frmSach_Load(object sender, EventArgs e)
         {
@@ -230,6 +230,11 @@ namespace QuanLyMuonTraSach_Nhom4
 
             // Đưa con trỏ chuột về ô đầu tiên để sẵn sàng gõ
             txtMaSach.Focus();
+        }
+
+        private void dgvSach_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

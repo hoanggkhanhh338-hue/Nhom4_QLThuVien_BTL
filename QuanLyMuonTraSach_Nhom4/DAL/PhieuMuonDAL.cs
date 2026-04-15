@@ -78,7 +78,7 @@ namespace QuanLyMuonTraSach_Nhom4.DAL
                     // Đọc mã phiếu
                     pm.MaPhieu = reader.GetString(reader.GetOrdinal("MaPhieu"));
 
-                    // Đọc mã độc giả (Cột này đang bị trống trong ảnh của ông nè)
+                    // Đọc mã độc giả 
                     pm.MaDocGia = reader.GetString(reader.GetOrdinal("MaDocGia"));
 
                     // Đọc ngày mượn

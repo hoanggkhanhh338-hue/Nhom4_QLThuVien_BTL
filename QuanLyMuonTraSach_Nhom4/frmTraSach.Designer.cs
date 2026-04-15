@@ -55,6 +55,7 @@
             // 
             // groupBox1
             // 
+            this.groupBox1.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.groupBox1.Controls.Add(this.btnTimKiem);
             this.groupBox1.Controls.Add(this.txtTimMaPhieu);
             this.groupBox1.Controls.Add(this.label1);
@@ -67,12 +68,13 @@
             // 
             // btnTimKiem
             // 
+            this.btnTimKiem.BackColor = System.Drawing.Color.GhostWhite;
             this.btnTimKiem.Location = new System.Drawing.Point(351, 47);
             this.btnTimKiem.Name = "btnTimKiem";
             this.btnTimKiem.Size = new System.Drawing.Size(100, 37);
             this.btnTimKiem.TabIndex = 2;
             this.btnTimKiem.Text = "Tìm Kiếm";
-            this.btnTimKiem.UseVisualStyleBackColor = true;
+            this.btnTimKiem.UseVisualStyleBackColor = false;
             this.btnTimKiem.Click += new System.EventHandler(this.btnTimKiem_Click);
             // 
             // txtTimMaPhieu
@@ -93,6 +95,7 @@
             // 
             // groupBox2
             // 
+            this.groupBox2.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.groupBox2.Controls.Add(this.dtpNgayTraThucTe);
             this.groupBox2.Controls.Add(this.label5);
             this.groupBox2.Controls.Add(this.label4);
@@ -103,14 +106,14 @@
             this.groupBox2.Controls.Add(this.label2);
             this.groupBox2.Location = new System.Drawing.Point(831, 114);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(496, 246);
+            this.groupBox2.Size = new System.Drawing.Size(529, 246);
             this.groupBox2.TabIndex = 2;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Thông tin phiếu mượn";
             // 
             // dtpNgayTraThucTe
             // 
-            this.dtpNgayTraThucTe.Location = new System.Drawing.Point(166, 181);
+            this.dtpNgayTraThucTe.Location = new System.Drawing.Point(180, 181);
             this.dtpNgayTraThucTe.Name = "dtpNgayTraThucTe";
             this.dtpNgayTraThucTe.Size = new System.Drawing.Size(200, 26);
             this.dtpNgayTraThucTe.TabIndex = 8;
@@ -136,26 +139,26 @@
             // 
             // txtHanTra
             // 
-            this.txtHanTra.Location = new System.Drawing.Point(127, 133);
+            this.txtHanTra.Location = new System.Drawing.Point(144, 130);
             this.txtHanTra.Name = "txtHanTra";
             this.txtHanTra.ReadOnly = true;
-            this.txtHanTra.Size = new System.Drawing.Size(100, 26);
+            this.txtHanTra.Size = new System.Drawing.Size(146, 26);
             this.txtHanTra.TabIndex = 5;
             // 
             // txtNgayMuon
             // 
-            this.txtNgayMuon.Location = new System.Drawing.Point(127, 87);
+            this.txtNgayMuon.Location = new System.Drawing.Point(144, 84);
             this.txtNgayMuon.Name = "txtNgayMuon";
             this.txtNgayMuon.ReadOnly = true;
-            this.txtNgayMuon.Size = new System.Drawing.Size(100, 26);
+            this.txtNgayMuon.Size = new System.Drawing.Size(146, 26);
             this.txtNgayMuon.TabIndex = 4;
             // 
             // txtTenDocGia
             // 
-            this.txtTenDocGia.Location = new System.Drawing.Point(127, 48);
+            this.txtTenDocGia.Location = new System.Drawing.Point(144, 48);
             this.txtTenDocGia.Name = "txtTenDocGia";
             this.txtTenDocGia.ReadOnly = true;
-            this.txtTenDocGia.Size = new System.Drawing.Size(100, 26);
+            this.txtTenDocGia.Size = new System.Drawing.Size(146, 26);
             this.txtTenDocGia.TabIndex = 3;
             // 
             // label3
@@ -179,11 +182,13 @@
             // dgvChiTietTra
             // 
             this.dgvChiTietTra.AllowUserToAddRows = false;
+            this.dgvChiTietTra.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight;
             this.dgvChiTietTra.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvChiTietTra.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colMaSach,
             this.colTenSach,
             this.colSoLuong});
+            this.dgvChiTietTra.GridColor = System.Drawing.SystemColors.ButtonHighlight;
             this.dgvChiTietTra.Location = new System.Drawing.Point(81, 210);
             this.dgvChiTietTra.Name = "dgvChiTietTra";
             this.dgvChiTietTra.RowHeadersWidth = 62;
@@ -203,6 +208,7 @@
             // 
             // btnTinhPhat
             // 
+            this.btnTinhPhat.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnTinhPhat.Location = new System.Drawing.Point(189, 432);
             this.btnTinhPhat.Name = "btnTinhPhat";
             this.btnTinhPhat.Size = new System.Drawing.Size(133, 37);
@@ -238,7 +244,7 @@
             // 
             // colSoLuong
             // 
-            this.colSoLuong.DataPropertyName = "(SoLuong";
+            this.colSoLuong.DataPropertyName = "SoLuong";
             this.colSoLuong.HeaderText = "Số Lượng";
             this.colSoLuong.MinimumWidth = 8;
             this.colSoLuong.Name = "colSoLuong";
@@ -248,6 +254,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ButtonFace;
             this.ClientSize = new System.Drawing.Size(1410, 614);
             this.Controls.Add(this.lblTienPhat);
             this.Controls.Add(this.btnTinhPhat);
